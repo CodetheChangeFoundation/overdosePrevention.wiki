@@ -20,6 +20,7 @@ overdose_prevention_database
 20 GiB
 
 ### Tables:
+```
 CREATE TABLE Site (
 	sid int PRIMARY KEY,
 	name varchar(100) NOT NULL,
@@ -32,10 +33,13 @@ CREATE TABLE Site (
 	service varchar(100) NOT NULL,
 	FOREIGN KEY (city) REFERENCES City
 );
+```
 
 Where service is one of 'Safe Injection', 'Replacement', 'Supervised Consumption', 'Detox', 'Nurse', 'Mobile Unit'
 
+```
 CREATE TABLE City (
 	cid int PRIMARY KEY,
 	city varchar(100)
 );
+```
