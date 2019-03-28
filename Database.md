@@ -28,10 +28,10 @@ CREATE TABLE Site (
 	hours varchar(1000),
 	street varchar(100) NOT NULL,
 	postal_code varchar(6) NOT NULL,
-	city varchar(100) NOT NULL,
+	cid int NOT NULL,
 	country varchar(100) NOT NULL,
 	service varchar(100) NOT NULL,
-	FOREIGN KEY (city) REFERENCES City
+	FOREIGN KEY (cid) REFERENCES City
 );
 ```
 
