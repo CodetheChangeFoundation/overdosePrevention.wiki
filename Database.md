@@ -5,7 +5,7 @@ Canada (Central)
 general-public-license
 
 ### Database Instance Name:
-overdose-prevention
+overdose-prevention-inst
 
 ### Database Name:
 overdose_prevention_database
