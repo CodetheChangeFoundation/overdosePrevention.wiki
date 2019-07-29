@@ -34,6 +34,7 @@ CREATE TABLE Site (
   service varchar(100) NOT NULL,
   lat varchar(20) NOT NULL,
   lon varchar(20) NOT NULL,
+  description varchar(5000) NOT NULL,
   FOREIGN KEY (cid) REFERENCES City(cid)
 );
 ```
